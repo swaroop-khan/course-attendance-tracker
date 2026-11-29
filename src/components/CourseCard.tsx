@@ -99,7 +99,7 @@ export function CourseCard({
                   <span aria-hidden="true">·</span>
                 </>
               )}
-              <span className="tabular-nums">Target {course.target}%</span>
+              <span className="text-xs text-slate-500">Target: {course.target}%</span>
             </div>
           </div>
 
