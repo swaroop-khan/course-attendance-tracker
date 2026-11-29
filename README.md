@@ -13,6 +13,7 @@ A responsive Student Course Attendance Tracker web app with full CRUD functional
 
 ## Project Structure
 
+```text
 course-attendance-tracker/
 ├── index.html
 ├── package.json
@@ -31,6 +32,7 @@ course-attendance-tracker/
     │   └── attendance.ts
     └── utils/
         └── attendance.ts
+```
 
 ## Getting Started
 
