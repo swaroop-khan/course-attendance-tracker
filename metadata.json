@@ -1,0 +1,6 @@
+{
+  "name": "Course Attendance Tracker",
+  "description": "A clean, modern Student Course Attendance Tracker with localStorage persistence, smart attendance projections, and one-click daily logging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
